@@ -1,0 +1,114 @@
+# Translation of Gravity Forms Brevo Add-On in Catalan
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Gravity Forms Brevo Add-On 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-03 00:00+0000\n"
+"PO-Revision-Date: 2026-03-03 00:00+0000\n"
+"Last-Translator: Nuvol.cat\n"
+"Language-Team: Catalan\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Plugin init
+msgid "Subscribe contact to Brevo only when payment is received."
+msgstr "Subscriure contacte a Brevo només quan es rebi el pagament."
+
+# Feed processing errors
+msgid "Brevo configuration incomplete. Please configure the API key."
+msgstr "Configuració de Brevo incompleta. Si us plau, configura la clau API."
+
+msgid "Contact email not found."
+msgstr "No s'ha pogut trobar l'email del contacte."
+
+msgid "Error connecting to Brevo: %s"
+msgstr "Error en connectar amb Brevo: %s"
+
+msgid "Brevo returned an error (Code %d): %s"
+msgstr "Brevo ha retornat un error (Codi %d): %s"
+
+msgid "Contact successfully synced with Brevo."
+msgstr "Contacte sincronitzat correctament amb Brevo."
+
+# Plugin settings
+msgid "Brevo Configuration"
+msgstr "Configuració de Brevo"
+
+msgid "Configure the connection to your Brevo account. You can find your API key in Brevo under SMTP & API > API Keys."
+msgstr "Configura la connexió amb el teu compte de Brevo. Pots trobar la teva clau API a Brevo sota SMTP & API > Claus API."
+
+msgid "Enter your Brevo API key (v3). You can find it in Brevo under SMTP & API > API Keys."
+msgstr "Introdueix la teva clau API de Brevo (v3). La pots trobar a Brevo sota SMTP & API > Claus API."
+
+msgid "API Key"
+msgstr "Clau API"
+
+# Feed settings
+msgid "Brevo Feed Configuration"
+msgstr "Configuració del Feed de Brevo"
+
+msgid "Feed Name"
+msgstr "Nom del feed"
+
+msgid "Enter a name to identify this feed."
+msgstr "Introdueix un nom per identificar aquest feed."
+
+# Lists
+msgid "Subscription Lists"
+msgstr "Llistes de subscripció"
+
+msgid "Search and select the Brevo lists to subscribe the contact to."
+msgstr "Cerca i selecciona les llistes de Brevo on subscriure el contacte."
+
+msgid "Enter Brevo list IDs separated by commas (ex: 2, 5, 10). You can find list IDs in Brevo under Contacts > Lists."
+msgstr "Introdueix els IDs de les llistes de Brevo separats per comes (ex: 2, 5, 10). Pots trobar els IDs de les llistes a Brevo sota Contactes > Llistes."
+
+# Email field
+msgid "Email"
+msgstr "Email"
+
+msgid "Select the form field that contains the contact email address."
+msgstr "Selecciona el camp del formulari que conté l'adreça d'email del contacte."
+
+msgid "Contact email address (required)"
+msgstr "Adreça d'email del contacte (obligatori)"
+
+# Brevo Attributes (dynamic)
+msgid "Brevo Attributes"
+msgstr "Atributs de Brevo"
+
+msgid "Map form fields to Brevo contact attributes. Add rows for each attribute you want to send. You can also type a custom attribute name."
+msgstr "Mapeja els camps del formulari als atributs de contacte de Brevo. Afegeix files per cada atribut que vulguis enviar. També pots escriure un nom d'atribut personalitzat."
+
+msgid "Map form fields to Brevo contact attributes. Enter the exact attribute name as configured in your Brevo account."
+msgstr "Mapeja els camps del formulari als atributs de contacte de Brevo. Escriu el nom exacte de l'atribut tal com està configurat al teu compte de Brevo."
+
+msgid "Brevo Attribute Name"
+msgstr "Nom de l'atribut de Brevo"
+
+msgid "Ex: FIRSTNAME"
+msgstr "Ex: FIRSTNAME"
+
+msgid "Form Field"
+msgstr "Camp del formulari"
+
+# Condition
+msgid "Condition"
+msgstr "Condició"
+
+msgid "Enable Condition"
+msgstr "Activar condició"
+
+msgid "Process this feed if"
+msgstr "Processar aquest feed si"
+
+# Feed list
+msgid "Name"
+msgstr "Nom"
+
+msgid "Lists"
+msgstr "Llistes"
